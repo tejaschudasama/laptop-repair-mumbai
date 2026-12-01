@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tejaschudasama.github.io/laptop-repair-mumbai/sitemap.xml
